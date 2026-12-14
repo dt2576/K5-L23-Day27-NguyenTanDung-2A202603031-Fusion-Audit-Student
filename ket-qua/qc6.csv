@@ -5,12 +5,12 @@ sequence_01,cam05,,chua_kiem,0,0,,Hold,"Chưa mở; kiểm 1 frame có cả xe �
 sequence_02,cam01,,chua_kiem,0,0,,Hold,"Chưa mở; kiểm 1 frame có cả xe đỗ và xe chạy"
 sequence_02,cam03,,chua_kiem,0,0,,Hold,"Kiểm lại track8/frame10 (script 18.72 px, hộp bị cắt mép dưới) cùng frame kề; xác nhận phép ghép detection, không suy từ 0 cờ"
 sequence_02,cam05,,chua_kiem,0,0,,Hold,"Chưa mở; kiểm 1 frame có cả xe đỗ và xe chạy"
-sequence_03,cam01,,chua_kiem,0,0,,Hold,"Mới xem frame11-12 cho ID swap; kiểm 1 frame có xe đỗ và chạy (tránh track4/6) để xác minh calib/đồng bộ"
-sequence_03,cam03,,chua_kiem,0,0,,Hold,"Chưa mở; kiểm 1 frame có cả xe đỗ và xe chạy"
+sequence_03,cam01,,khong,0,0,,Release,
+sequence_03,cam03,,chua_kiem,0,0,,Hold,"Track9 bị cắt mép frame5; mốc đỗ track2 lệch trái/dưới 4.80 px dưới ngưỡng 6.0; track5 không có trong ảnh; cần frame thấy trọn track9 hoặc kiểm track7 cùng ảnh"
 sequence_03,cam05,,co,1,0,SNS,Rework,"Đồng bộ lại timestamp cam05 frame 0-9 hoặc loại đoạn; nếu log cho thấy lỗi pipeline ghi PRC; chạy lại moving_only = 0 cờ"
 sequence_04,cam01,,chua_kiem,0,0,,Hold,"Chưa mở; kiểm 1 frame có cả xe đỗ và xe chạy"
 sequence_04,cam03,,chua_kiem,0,0,,Hold,"Chưa mở; kiểm 1 frame có cả xe đỗ và xe chạy"
 sequence_04,cam05,,khong,0,0,,Release,
-sequence_05,cam01,,chua_kiem,0,0,,Hold,"Chờ tag lock-d27 và flags_holdout; kiểm theo phân lượt của P3"
-sequence_05,cam03,,chua_kiem,0,0,,Hold,"Chờ tag lock-d27 và flags_holdout; kiểm theo phân lượt của P3"
-sequence_05,cam05,,chua_kiem,0,0,,Hold,"Chờ tag lock-d27 và flags_holdout; kiểm theo phân lượt của P3"
+sequence_05,cam01,12,khong,1,0,SNS,Rework,"Hiệu chuẩn lại cam01 frame 12-19 (calib_step 0.75 độ; P2 frame 12 thấy track 3 và 8 cùng lệch một hướng) hoặc loại đoạn; chạy lại calib_step = 0 cờ"
+sequence_05,cam03,,chua_kiem,0,0,,Hold,"Không có cờ mức camera, chưa mở; kiểm 1 frame có xe đỗ và xe chạy, tránh track 3/8 (đã hết quỹ 3 lượt)"
+sequence_05,cam05,,chua_kiem,0,0,,Hold,"Không có cờ mức camera, chưa mở; kiểm 1 frame có xe đỗ và xe chạy, tránh track 3/8 (đã hết quỹ 3 lượt)"
