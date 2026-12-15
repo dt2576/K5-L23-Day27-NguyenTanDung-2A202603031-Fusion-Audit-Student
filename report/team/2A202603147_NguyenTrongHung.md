@@ -36,7 +36,7 @@
 - Đã bàn giao kết quả cho P3 ghi `audit_log.csv` (dòng 4, `reviewer=P5`), P2 cập nhật `flags_04.csv` (`checked=yes, correct=yes` tại commit `9a8882e`), và P4 tổng hợp `qc6.csv` & `decision.md`.
 
 ### T5 — Tổng hợp báo cáo nhóm và 5 slide trình bày
-- Tổng hợp toàn bộ kết quả T1–T5 (ngưỡng `thresholds.yaml`, kiểm định `8/8` cờ đúng, nhật ký `9/30` lượt, Hold-out `sequence_05` với 3 cờ sau tag `lock-d27`, phiếu `qc6.csv` và `decision.md`) vào `report/team/group_report.md`.
+- Tổng hợp toàn bộ kết quả T1–T5 (ngưỡng `thresholds.yaml`, kiểm định `8/8` cờ đúng, nhật ký `14/30` lượt (`seq01: 2, seq02: 1, seq03: 7, seq04: 1, seq05: 3`), Hold-out `sequence_05` đạt `3/3` cờ đúng sau tag `lock-d27`, phiếu `qc6.csv` và `decision.md`) vào `report/team/group_report.md`.
 - Hoàn thiện 5 slide `ket-qua/present.pdf` chỉ dùng bảng/biểu đồ/số liệu, không chèn ảnh dữ liệu hay ảnh chụp CVAT.
 
 ### Phiếu cá nhân
@@ -61,4 +61,6 @@
    - Trả lời: Phải khóa ngưỡng tại tag `lock-d27` trước khi chạy `sequence_05` để giữ tính độc lập cho tập kiểm tra (hold-out), tránh việc chỉnh ngưỡng ăn theo dữ liệu kiểm tra (data leakage / overfitting), từ đó đánh giá khách quan khả năng phát hiện lỗi và tỷ lệ cờ sai của bộ ngưỡng trên dữ liệu mới.
 3. **Cờ `implied_speed` báo 80 m/s ở một xe con. Hai nguyên nhân có thể, và một lượt mở ảnh để phân biệt.**
    - Trả lời: Hai nguyên nhân có thể là: (1) **nhầm/đổi ID track (ID switch)** khiến cùng một `track_id` nhảy từ xe này sang xe khác giữa hai frame liên tiếp, hoặc (2) **lỗi đặt sai vị trí cuboid / nhảy tâm đột ngột** (hoặc thiếu frame/sai timestamp) của cùng một chiếc xe. Chỉ cần **1 lượt mở ảnh/CVAT** tại cặp frame báo cờ trên camera nhìn rõ track đó: nếu cuboid ở frame sau nhảy sang ôm một chiếc xe khác (khác cụm điểm LiDAR) thì là ID switch; nếu vẫn thuộc chiếc xe cũ nhưng hộp bị đặt lệch hẳn khỏi thân xe và điểm LiDAR thì là lỗi vị trí cuboid.
+
+
 
